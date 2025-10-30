@@ -393,14 +393,6 @@ batchSize: 25; // instead of 50
 - [ ] **Export/Import**: Conversation backup
 - [ ] **Search**: Search in conversation history
 
-## 🤝 Contributing
-
-1. Fork the project
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit changes (`git commit -m 'Add AmazingFeature'`)
-4. Push to branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
 ## 📄 License
 
 This project is under MIT license. See the `LICENSE` file for more details.
@@ -409,9 +401,6 @@ This project is under MIT license. See the `LICENSE` file for more details.
 
 **Timothy Kotzerke**
 
-- Personal conversational AI project
-- Uses my personal messages to create an authentic assistant
-
 ---
 
-_Created with ❤️ using SvelteKit, Tailwind CSS 4, and the power of local RAG_
+\_Created with ❤️
