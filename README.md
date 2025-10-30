@@ -393,10 +393,6 @@ batchSize: 25; // instead of 50
 - [ ] **Export/Import**: Conversation backup
 - [ ] **Search**: Search in conversation history
 
-## 📄 License
-
-This project is under MIT license. See the `LICENSE` file for more details.
-
 ## 👨‍💻 Author
 
 **Timothy Kotzerke**

@@ -397,9 +397,6 @@ batchSize: 25; // au lieu de 50
 
 **Timothy Kotzerke**
 
-- Projet personnel d'IA conversationnelle
-- Utilise mes messages personnels pour créer un assistant authentique
-
 ---
 
 \_Créé avec ❤️
